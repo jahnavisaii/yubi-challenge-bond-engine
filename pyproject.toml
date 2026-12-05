@@ -1,0 +1,9 @@
+[project]
+name = "yubi-bond-engine"
+version = "1.0.0"
+description = "Deterministic bond pricing engine (Yubi campus challenge, Problem 1)"
+requires-python = ">=3.12,<3.13"
+dependencies = []          # intentionally none: standard library only
+
+[tool.setuptools.packages.find]
+where = ["src"]

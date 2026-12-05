@@ -1,0 +1,10 @@
+[
+ {"isin":"SAMPLE-GSEC-10Y","issue":"2021-06-15","maturity":"2031-06-15","coupon":"0.0635","freq":2,"daycount":"30/360US","bdc":"FOLLOWING","yield":0.0680},
+ {"isin":"SAMPLE-CORP-AA-ANNUAL","issue":"2024-03-31","maturity":"2029-03-31","coupon":"0.0925","freq":1,"daycount":"ACT/365F","bdc":"MODIFIED_FOLLOWING","eom":true,"holidays":["2027-01-26","2028-01-26"],"yield":0.0975},
+ {"isin":"SAMPLE-ZERO-3Y","issue":"2025-12-07","maturity":"2028-12-07","coupon":"0","freq":0,"daycount":"ACT/365F","yield_freq":2,"yield":0.0810},
+ {"isin":"SAMPLE-QTR-ACT360","issue":"2025-02-28","maturity":"2030-02-28","coupon":"0.0875","freq":4,"daycount":"ACT/360","eom":true,"yield":0.0860},
+ {"isin":"SAMPLE-GOVT-ICMA","issue":"2020-01-10","maturity":"2035-07-10","coupon":"0.0710","freq":2,"daycount":"ACT/ACT ICMA","yield":0.0715},
+ {"isin":"SAMPLE-STUB-FIRST","issue":"2026-10-20","maturity":"2031-04-30","coupon":"0.0800","freq":2,"daycount":"30E/360","yield":0.0790},
+ {"isin":"SAMPLE-LAST-PERIOD","issue":"2023-02-10","maturity":"2027-02-10","coupon":"0.0900","freq":2,"daycount":"ACT/ACT ISDA","yield":0.0800},
+ {"isin":"SAMPLE-NCD-MONTHLY","issue":"2025-09-30","maturity":"2028-09-30","coupon":"0.1050","freq":12,"daycount":"30/360US","eom":true,"yield":0.1100}
+]

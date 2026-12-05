@@ -1,0 +1,1 @@
+# Intentionally empty: this project uses only the Python 3.12 standard library.
